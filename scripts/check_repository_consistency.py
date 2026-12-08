@@ -66,7 +66,7 @@ RE_KEYWORD_DEFAULT_VALUE = re.compile(
     r"default_value\s*=\s*([rRuUbB]?(?:'[^'\\]*(?:\\.[^'\\]*)*'|\"[^\"\\]*(?:\\.[^\"\\]*)*\"))"
 )
 RE_LAUNCH_EXECUTABLE = re.compile(r"""executable\s*=\s*["']([^"']+)["']""")
-SPECIAL_TOPICS = {"/tf", "/tf_static", "/diagnostics"}
+SPECIAL_TOPICS = {"/clock", "/tf", "/tf_static", "/diagnostics"}
 
 ANSI_RESET = "\033[0m"
 ANSI_GREEN = "\033[32m"
